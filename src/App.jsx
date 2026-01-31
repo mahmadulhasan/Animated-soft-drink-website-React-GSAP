@@ -28,7 +28,7 @@ const App = () => {
         <div id="smooth-content">
           <HeroSection />
           <MessageSection />
-          {/* <FlavorSection /> */}
+          <FlavorSection />
           <NutritionSection />
           <BenefitSection />
           <TestimonialSection />
