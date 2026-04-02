@@ -31,7 +31,7 @@ const Navbar = () => {
   return (
     <>
       <div className="fixed top-0 w-full flex items-center justify-between z-999 py-2 px-5">
-        <img src="/public/images/nav-logo.svg" alt="navbarlogo" />
+        <img src="/images/nav-logo.svg" alt="navbarlogo" />
         <div
           className="relative w-[40px] h-[32px] flex items-center justify-center cursor-pointer"
           onClick={() => setnavopen(!navopen)}
