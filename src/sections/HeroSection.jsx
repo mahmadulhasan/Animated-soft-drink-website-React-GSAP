@@ -90,17 +90,17 @@ const HeroSection = () => {
     <section className="bg-main-bg min-h-[100vh]">
       <div className="hero-container">
         {/* <img
-          src="/public/images/hero-img.png"
+          src="/images/hero-img.png"
           alt="heroimg"
           className="absolute bottom-0 left-1/2 -translate-1/2 object-auto scale-100 md:scale-150"
         /> */}
         <img
-          src="/public/images/brown-drink.webp"
+          src="/images/brown-drink.webp"
           alt=""
           className="moveleft absolute left-5  scale-[50%] -rotate-[45deg] bottom-0 md:bottom-auto"
         />
         <img
-          src="/public/images/orange-drink.webp"
+          src="/images/orange-drink.webp"
           alt=""
           className="moveright absolute right-5  scale-[50%] bottom-0 "
         />
